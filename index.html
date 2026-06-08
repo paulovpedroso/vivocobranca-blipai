@@ -159,7 +159,7 @@ nav.scrolled{border-bottom:1px solid var(--line);background:rgba(5,7,15,.9)}
 .insight{margin-top:40px;border-left:3px solid var(--vivo-bright);padding:6px 0 6px 26px;font-size:clamp(19px,2.4vw,26px);font-weight:300;color:#1A2540;max-width:46ch;line-height:1.35}
 .insight b{font-weight:700;color:var(--blip-deep)}
 /* architecture */
-.arch-wrap{margin-top:60px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,#070B16,#0B1020);padding:36px 32px;overflow-x:auto;width:min(95vw,1780px);margin-left:50%;transform:translateX(-50%)}
+.arch-wrap{margin-top:60px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,#070B16,#0B1020);padding:30px 28px;overflow-x:auto;width:min(90vw,1380px);margin-left:50%;transform:translateX(-50%)}
 .arch-wrap.reveal{transform:translateX(-50%) translateY(30px)}
 .arch-wrap.reveal.in{transform:translateX(-50%)}
 .arch-wrap svg{display:block}
@@ -304,7 +304,7 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
       <button id="g-go" class="g-btn">Entrar</button>
     </div>
     <div id="g-err" class="g-err">Senha incorreta. Tente novamente.</div>
-    <div class="g-foot">Régua de Cobrança Conversacional · B2B Reneg &amp; PIX</div>
+    <div class="g-foot">Cobrança Preventiva Conversacional · Foco no over 15</div>
   </div>
 </div>
 <script>
@@ -341,7 +341,7 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
       <a href="#requisitos">Requisitos</a>
       <a href="#simulador">Simulador</a>
     </div>
-    <a href="https://wa.me/5511973638069?text=Ol%C3%A1%20Cristiane!%20Quero%20avan%C3%A7ar%20com%20a%20PoC%20de%20cobran%C3%A7a%20Blip%20%C3%97%20Vivo." class="nav-cta" target="_blank">Avançar com a PoC</a>
+    <a href="https://wa.me/5511973638069?text=Ol%C3%A1%20Cristiane!%20Quero%20avan%C3%A7ar%20com%20o%20MVP%20de%20cobran%C3%A7a%20Blip%20%C3%97%20Vivo." class="nav-cta" target="_blank">Avançar com o MVP</a>
   </div>
 </nav>
 
@@ -351,15 +351,15 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
     <div class="reveal in">
       <div class="eyebrow">Inteligência Conversacional × Recuperação de Caixa</div>
       <h1>Cobrança que é<br><span class="grad">vista, entendida</span><br>e paga.</h1>
-      <p>Quando comunicação e pagamento acontecem no mesmo fluxo, a conversão dispara. Não basta emitir faturas — é preciso garantir que a cobrança chegue com o menor esforço possível. Esta é a proposta de PoC para transformar a inadimplência da Vivo Empresas em caixa antecipado, no WhatsApp, com PIX dentro da própria conversa.</p>
+      <p>Quando comunicação e pagamento acontecem no mesmo fluxo, a conversão dispara. Não basta emitir faturas — é preciso garantir que a cobrança chegue com o menor esforço possível. Este é o MVP para reduzir a entrada da Vivo Empresas no <strong style="color:#fff;font-weight:400">over 15</strong>: lembretes preventivos no WhatsApp, com PIX e boleto resolvidos dentro da própria conversa.</p>
       <div class="hero-cta-row">
         <a href="#arquitetura" class="btn btn-primary">Ver a arquitetura →</a>
         <a href="#simulador" class="btn btn-ghost">Simular recuperação</a>
       </div>
       <div class="hero-tags">
-        <span class="htag"><span class="pip"></span> Foco: coorte <b>D+15</b></span>
+        <span class="htag"><span class="pip"></span> Meta: reduzir o <b>over 15</b></span>
         <span class="htag"><b>WhatsApp Business API</b> oficial</span>
-        <span class="htag"><b>PIX</b> Copia e Cola &amp; Automático</span>
+        <span class="htag"><b>PIX</b> &amp; <b>Boleto</b> na conversa</span>
         <span class="htag">Multiagente no <b>Blip Studio</b></span>
       </div>
     </div>
@@ -483,33 +483,33 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
     <div class="reveal">
       <div class="eyebrow purple">03 — O Desafio da Vivo Empresas</div>
       <h2 class="section-title">"Nossa dor é <span style="color:var(--vivo-soft)">inadimplência</span>."</h2>
-      <p class="lead">A Vivo Empresas vende produtos móveis (foco em Pós-pago) e equipamentos para PMEs. O canal de vendas no WhatsApp converte bem — mas a inadimplência está comprometendo a Alta Líquida, que desconta clientes que dão churn ou não pagam a conta.</p>
+      <p class="lead">A Vivo Empresas vende produtos móveis (foco em Pós-pago) e equipamentos para PMEs. O canal de vendas no WhatsApp converte bem — mas a inadimplência compromete a Alta Líquida. O indicador <strong style="color:#fff;font-weight:600">over 15</strong> (clientes que passam de 15 dias em atraso) é o KPI oficial mais acompanhado pela companhia e onde está o maior volume. Reduzir a entrada nesse patamar é a prioridade.</p>
     </div>
     <div class="pain-grid reveal">
       <div class="pain"><h4>Canais massivos ineficazes</h4><p>Cobrança via e-mail, SMS e push tem baixíssima efetividade. O cliente não vê, não entende, ou não age.</p></div>
       <div class="pain"><h4>Atrito no bot atual</h4><p>O bot determinístico atual pede o CNPJ logo na saudação — gerando grande abandono antes mesmo de começar.</p></div>
-      <div class="pain"><h4>B2B pouco digitalizado</h4><p>Diferente do B2C, o cliente B2B depende de contato consultivo humano para receber faturas e resolver pendências.</p></div>
+      <div class="pain"><h4>Portal com login e senha</h4><p>Hoje o cliente é jogado num portal com autenticação para ver a fatura. A barreira de login derruba o pagamento — precisamos resolver dentro da conversa.</p></div>
       <div class="pain"><h4>Dívida vira churn</h4><p>O cliente fica muito tempo sem pagar, acumula dívida e acaba cancelando — trocando de operadora por causa da cobrança.</p></div>
       <div class="pain"><h4>Jornada engessada</h4><p>Fluxo determinístico e rígido. "Cliente atritado não compra" — e o microempresário não tem tempo a perder.</p></div>
-      <div class="pain"><h4>Falta de benchmark</h4><p>A Vivo busca referências de mercado e direção sobre o próprio nível de maturidade em mensageria.</p></div>
+      <div class="pain"><h4>Burocracia de dados e APIs</h4><p>Acessar sistemas e dados internos da Vivo passa por processos demorados. Simplificar esse acesso é o que viabiliza o MVP no tempo certo.</p></div>
     </div>
     <div class="reveal" style="margin-top:90px">
-      <div class="eyebrow purple">Onde o projeto se encaixa no funil</div>
-      <h3 style="font-size:26px;margin:20px 0 8px;max-width:26ch">O projeto atua no pós-venda — recuperação e retenção</h3>
+      <div class="eyebrow purple">Onde o MVP atua</div>
+      <h3 style="font-size:26px;margin:20px 0 8px;max-width:30ch">Prevenir a entrada no over 15 — antes do vencimento</h3>
       <div class="funnel-band">
-        <div class="fb"><div class="st">Topo de funil</div><h4>Atração</h4><p>Geração de leads e tráfego — onde o carrinho já performa bem hoje.</p></div>
-        <div class="fb"><div class="st">Meio de funil</div><h4>Conversão &amp; Ativação</h4><p>Fechamento do pedido, emissão e ativação do chip.</p></div>
-        <div class="fb hi"><span class="pin">Escopo da PoC</span><div class="st">Pós-venda &amp; Qualidade</div><h4>Cobrança &amp; Retenção</h4><p>Recuperação de inadimplência e prevenção de churn — o foco deste projeto.</p></div>
+        <div class="fb"><div class="st">Antes do over 15</div><h4>Prevenção</h4><p>Ações em D-3 e D0 para o cliente pagar em dia e não entrar no indicador.</p></div>
+        <div class="fb hi"><span class="pin">Foco do MVP</span><div class="st">Marco crítico</div><h4>Over 15</h4><p>Reduzir o volume de clientes que ultrapassam 15 dias de atraso — a meta acompanhada pela companhia.</p></div>
+        <div class="fb"><div class="st">Depois do over 15</div><h4>Cobrança existente</h4><p>Equipes de cobrança da Vivo já atuam após o D+15. O MVP não sobrepõe esse trabalho.</p></div>
       </div>
     </div>
     <div class="reveal" style="margin-top:60px">
       <div class="num-grid" style="margin-top:0">
         <div class="num"><div class="v">~7 mil</div><div class="l">Altas por mês no canal</div></div>
-        <div class="num"><div class="v" style="background:linear-gradient(120deg,#fff,var(--vivo-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">60%</div><div class="l">Ficam inadimplentes nos primeiros 15 dias</div></div>
+        <div class="num"><div class="v" style="background:linear-gradient(120deg,#fff,var(--vivo-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">60%</div><div class="l">Entram no over 15 (inadimplentes além de 15 dias)</div></div>
         <div class="num"><div class="v" style="background:linear-gradient(120deg,#fff,var(--vivo-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">50%</div><div class="l">Seguem inadimplentes aos 30 dias</div></div>
         <div class="num"><div class="v" style="background:linear-gradient(120deg,#fff,var(--vivo-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">19%</div><div class="l">Têm a linha cancelada por IP em 7 meses</div></div>
       </div>
-      <p class="sec-foot-note">Ticket médio de R$ 50 · Disparos multicanal hoje a cada 2–3 dias desde o 5º dia de atraso (e-mail, WhatsApp, SatPush, RCS, SMS na quebra).</p>
+      <p class="sec-foot-note">Ticket médio de R$ 50 · A operação segue ciclos de faturamento; o MVP usa esses ciclos para agir nas datas críticas (D-3 e D0) e frear a entrada no over 15.</p>
     </div>
   </div>
 </section>
@@ -541,11 +541,11 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <section class="section dark-sec" id="arquitetura">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow">05 — A Arquitetura da Jornada</div>
-      <h2 class="section-title">A régua de cobrança, <b>ponta a ponta.</b></h2>
-      <p class="lead">Leia da esquerda para a direita: do preventivo (antes do vencimento) à retenção (antes do cancelamento). Em cada estágio, a notificação que enviamos, o agente de IA acionado no Blip Studio e os sistemas e canais que integramos — tudo sobre uma camada compartilhada de orquestração, memória e governança.</p>
+      <div class="eyebrow">05 — A Jornada do MVP</div>
+      <h2 class="section-title">Atacar o <b>over 15</b> na origem.</h2>
+      <p class="lead">O MVP concentra esforço onde o resultado aparece mais rápido: nas ações críticas entre <strong style="color:#fff;font-weight:600">D-3 e o dia do vencimento (D0)</strong>, para reduzir a entrada de clientes no indicador <strong style="color:#fff;font-weight:600">over 15</strong> — o KPI oficial mais acompanhado pela companhia. Leia da esquerda para a direita: em cada estágio, a notificação que enviamos, o agente de IA acionado no Blip Studio e os sistemas e canais integrados.</p>
     </div>
-    <div class="arch-wrap reveal"><svg viewBox="0 0 1618 708" xmlns="http://www.w3.org/2000/svg" font-family="Lexend,sans-serif" style="width:100%;height:auto;min-width:1180px">
+    <div class="arch-wrap reveal"><svg viewBox="0 0 1090 708" xmlns="http://www.w3.org/2000/svg" font-family="Lexend,sans-serif" style="width:100%;height:auto;min-width:1180px">
 <defs>
 <marker id="kar" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0,0 L9,5 L0,10 Z" fill="#1FB6FF"/></marker>
 <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
@@ -555,27 +555,21 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
  <stop offset="0%" stop-color="#10162A"/><stop offset="100%" stop-color="#0B0F1C"/>
 </linearGradient>
 </defs>
-<text x="26" y="40" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#6C7795">INÍCIO DA JORNADA</text>
-<text x="1592" y="40" text-anchor="end" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#6C7795">FIM DA JORNADA</text>
-<line x1="149.0" y1="92" x2="1469.0" y2="92" stroke="url(#rail)" stroke-width="3" marker-end="url(#kar)"/>
+<text x="281.0" y="40" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#1FD08A">PREVENÇÃO · ANTES DO VENCIMENTO</text>
+<text x="941.0" y="40" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#C77DFF">MARCO · OVER 15</text>
+<line x1="149.0" y1="92" x2="941.0" y2="92" stroke="url(#rail)" stroke-width="3" marker-end="url(#kar)"/>
 <circle cx="149.0" cy="92" r="7" fill="#1FD08A" stroke="#05070F" stroke-width="3"/>
 <text x="149.0" y="62" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="-.02em" fill="#1FD08A">D-3</text>
-<text x="149.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">PREVENTIVO</text>
+<text x="149.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">PREVENTIVO · FOCO MVP</text>
 <circle cx="413.0" cy="92" r="7" fill="#1FD08A" stroke="#05070F" stroke-width="3"/>
 <text x="413.0" y="62" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="-.02em" fill="#1FD08A">D0</text>
-<text x="413.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">VENCIMENTO</text>
+<text x="413.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">VENCIMENTO · FOCO MVP</text>
 <circle cx="677.0" cy="92" r="7" fill="#0096FA" stroke="#05070F" stroke-width="3"/>
 <text x="677.0" y="62" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="-.02em" fill="#0096FA">D+5</text>
 <text x="677.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">ATRASO INICIAL</text>
 <circle cx="941.0" cy="92" r="7" fill="#A12FCB" stroke="#05070F" stroke-width="3"/>
 <text x="941.0" y="62" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="-.02em" fill="#A12FCB">D+15</text>
-<text x="941.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">COORTE FOCO · 60%</text>
-<circle cx="1205.0" cy="92" r="7" fill="#F5A623" stroke="#05070F" stroke-width="3"/>
-<text x="1205.0" y="62" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="-.02em" fill="#F5A623">D+30</text>
-<text x="1205.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">INTENSIFICAÇÃO</text>
-<circle cx="1469.0" cy="92" r="7" fill="#A12FCB" stroke="#05070F" stroke-width="3"/>
-<text x="1469.0" y="62" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="-.02em" fill="#A12FCB">D+60</text>
-<text x="1469.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">RETENÇÃO</text>
+<text x="941.0" y="79" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.4" fill="#6C7795">MARCO · OVER 15</text>
 <text x="26" y="120" font-size="10" font-weight="700" letter-spacing="2" fill="#1FB6FF">NOTIFICAÇÃO ENVIADA</text>
 <text x="26" y="290" font-size="10" font-weight="700" letter-spacing="2" fill="#1FB6FF">AGENTE ACIONADO</text>
 <text x="26" y="422" font-size="10" font-weight="700" letter-spacing="2" fill="#1FB6FF">SISTEMAS · CANAIS INTEGRADOS</text>
@@ -603,7 +597,10 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <text x="68" y="500" font-size="11" font-weight="500" fill="#cdd9f0">PIX Copia e Cola</text>
 <rect x="42" y="517" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
 <circle cx="56" cy="530" r="3.2" fill="#1FB6FF"/>
-<text x="68" y="534" font-size="11" font-weight="500" fill="#cdd9f0">Billing · Fatura</text>
+<text x="68" y="534" font-size="11" font-weight="500" fill="#cdd9f0">Boleto · 2ª via</text>
+<rect x="42" y="551" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
+<circle cx="56" cy="564" r="3.2" fill="#1FB6FF"/>
+<text x="68" y="568" font-size="11" font-weight="500" fill="#cdd9f0">Billing · Fatura</text>
 <line x1="149.0" y1="264" x2="149.0" y2="304" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <line x1="149.0" y1="396" x2="149.0" y2="436" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <rect x="290" y="132" width="246" height="132" rx="14" fill="url(#krow)" stroke="#1FD08A" stroke-opacity="0.5" stroke-width="1.3"/>
@@ -630,7 +627,10 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <text x="332" y="500" font-size="11" font-weight="500" fill="#cdd9f0">PIX dinâmico</text>
 <rect x="306" y="517" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
 <circle cx="320" cy="530" r="3.2" fill="#1FB6FF"/>
-<text x="332" y="534" font-size="11" font-weight="500" fill="#cdd9f0">Webhook conciliação</text>
+<text x="332" y="534" font-size="11" font-weight="500" fill="#cdd9f0">Boleto dinâmico</text>
+<rect x="306" y="551" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
+<circle cx="320" cy="564" r="3.2" fill="#1FB6FF"/>
+<text x="332" y="568" font-size="11" font-weight="500" fill="#cdd9f0">Webhook conciliação</text>
 <line x1="413.0" y1="264" x2="413.0" y2="304" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <line x1="413.0" y1="396" x2="413.0" y2="436" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <rect x="554" y="132" width="246" height="132" rx="14" fill="url(#krow)" stroke="#0096FA" stroke-opacity="0.5" stroke-width="1.3"/>
@@ -640,7 +640,7 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <text x="587" y="172" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">V</text>
 <text x="604" y="167" font-size="10" font-weight="700" fill="#cfe9ff">Vivo Empresas</text>
 <text x="584" y="190" font-size="11.5" font-weight="600" fill="#eaf4ff">Reativação leve</text>
-<text x="584" y="204" font-size="9.5" font-weight="300" fill="#9fb8cc">Fatura em aberto + PIX imediato</text>
+<text x="584" y="204" font-size="9.5" font-weight="300" fill="#9fb8cc">Fatura em aberto + pagamento imedi</text>
 <text x="572" y="248" font-size="10.5" font-weight="300" fill="#9AA6C4">Mensagem ativa · template HSM</text>
 <rect x="554" y="304" width="246" height="92" rx="13" fill="#0E1426" stroke="#1FB6FF" stroke-opacity="0.4" stroke-width="1.2"/>
 <circle cx="588" cy="350.0" r="17" fill="#0096FA" opacity="0.16"/>
@@ -657,7 +657,10 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <text x="596" y="500" font-size="11" font-weight="500" fill="#cdd9f0">PIX imediato</text>
 <rect x="570" y="517" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
 <circle cx="584" cy="530" r="3.2" fill="#1FB6FF"/>
-<text x="596" y="534" font-size="11" font-weight="500" fill="#cdd9f0">CRM · 2ª via</text>
+<text x="596" y="534" font-size="11" font-weight="500" fill="#cdd9f0">Boleto · 2ª via</text>
+<rect x="570" y="551" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
+<circle cx="584" cy="564" r="3.2" fill="#1FB6FF"/>
+<text x="596" y="568" font-size="11" font-weight="500" fill="#cdd9f0">CRM · status</text>
 <line x1="677.0" y1="264" x2="677.0" y2="304" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <line x1="677.0" y1="396" x2="677.0" y2="436" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <rect x="818" y="132" width="246" height="132" rx="14" fill="url(#krow)" stroke="#A12FCB" stroke-opacity="0.5" stroke-width="1.3"/>
@@ -666,14 +669,14 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <circle cx="852" cy="168" r="9" fill="#A12FCB"/>
 <text x="851" y="172" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">V</text>
 <text x="868" y="167" font-size="10" font-weight="700" fill="#cfe9ff">Vivo Empresas</text>
-<text x="848" y="190" font-size="11.5" font-weight="600" fill="#eaf4ff">Negociação ativa</text>
-<text x="848" y="204" font-size="9.5" font-weight="300" fill="#9fb8cc">PIX à vista ou parcelado + bônus</text>
+<text x="848" y="190" font-size="11.5" font-weight="600" fill="#eaf4ff">Última janela antes do over 15</text>
+<text x="848" y="204" font-size="9.5" font-weight="300" fill="#9fb8cc">Regularização com 1 toque</text>
 <text x="836" y="248" font-size="10.5" font-weight="300" fill="#9AA6C4">Mensagem ativa · template HSM</text>
 <rect x="818" y="304" width="246" height="92" rx="13" fill="#0E1426" stroke="#1FB6FF" stroke-opacity="0.4" stroke-width="1.2"/>
 <circle cx="852" cy="350.0" r="17" fill="#0096FA" opacity="0.16"/>
 <circle cx="852" cy="350.0" r="9" fill="#0096FA"/>
 <text x="876" y="338" font-size="9" font-weight="700" letter-spacing="1.2" fill="#1FB6FF">BLIP STUDIO</text>
-<text x="876" y="356" font-size="13.5" font-weight="700" fill="#fff">Agente de Negociação</text>
+<text x="876" y="356" font-size="13.5" font-weight="700" fill="#fff">Agente de Cobrança</text>
 <text x="876" y="372" font-size="9.5" font-weight="300" fill="#6C7795">orquestrado · A2A · MCP</text>
 <rect x="818" y="436" width="246" height="176" rx="13" fill="url(#krow)" stroke="rgba(255,255,255,.10)" stroke-width="1"/>
 <rect x="834" y="449" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
@@ -681,73 +684,19 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <text x="860" y="466" font-size="11" font-weight="500" fill="#cdd9f0">WhatsApp Business</text>
 <rect x="834" y="483" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
 <circle cx="848" cy="496" r="3.2" fill="#1FB6FF"/>
-<text x="860" y="500" font-size="11" font-weight="500" fill="#cdd9f0">API Renegociação</text>
+<text x="860" y="500" font-size="11" font-weight="500" fill="#cdd9f0">PIX · Boleto</text>
 <rect x="834" y="517" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
 <circle cx="848" cy="530" r="3.2" fill="#1FB6FF"/>
-<text x="860" y="534" font-size="11" font-weight="500" fill="#cdd9f0">PIX Automático</text>
+<text x="860" y="534" font-size="11" font-weight="500" fill="#cdd9f0">RCS · SMS fallback</text>
 <rect x="834" y="551" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
 <circle cx="848" cy="564" r="3.2" fill="#1FB6FF"/>
-<text x="860" y="568" font-size="11" font-weight="500" fill="#cdd9f0">Débito automático</text>
+<text x="860" y="568" font-size="11" font-weight="500" fill="#cdd9f0">Transbordo humano</text>
 <line x1="941.0" y1="264" x2="941.0" y2="304" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
 <line x1="941.0" y1="396" x2="941.0" y2="436" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
-<rect x="1082" y="132" width="246" height="132" rx="14" fill="url(#krow)" stroke="#F5A623" stroke-opacity="0.5" stroke-width="1.3"/>
-<rect x="1082" y="144" width="3.5" height="108" rx="2" fill="#F5A623"/>
-<rect x="1100" y="152" width="196" height="58" rx="11" fill="#13202A" stroke="rgba(255,255,255,.06)"/>
-<circle cx="1116" cy="168" r="9" fill="#A12FCB"/>
-<text x="1115" y="172" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">V</text>
-<text x="1132" y="167" font-size="10" font-weight="700" fill="#cfe9ff">Vivo Empresas</text>
-<text x="1112" y="190" font-size="11.5" font-weight="600" fill="#eaf4ff">Escalonamento</text>
-<text x="1112" y="204" font-size="9.5" font-weight="300" fill="#9fb8cc">Condições especiais + transbordo</text>
-<text x="1100" y="248" font-size="10.5" font-weight="300" fill="#9AA6C4">Mensagem ativa · template HSM</text>
-<rect x="1082" y="304" width="246" height="92" rx="13" fill="#0E1426" stroke="#1FB6FF" stroke-opacity="0.4" stroke-width="1.2"/>
-<circle cx="1116" cy="350.0" r="17" fill="#0096FA" opacity="0.16"/>
-<circle cx="1116" cy="350.0" r="9" fill="#0096FA"/>
-<text x="1140" y="338" font-size="9" font-weight="700" letter-spacing="1.2" fill="#1FB6FF">BLIP STUDIO</text>
-<text x="1140" y="356" font-size="13.5" font-weight="700" fill="#fff">Agente de Cobrança</text>
-<text x="1140" y="372" font-size="9.5" font-weight="300" fill="#6C7795">orquestrado · A2A · MCP</text>
-<rect x="1082" y="436" width="246" height="176" rx="13" fill="url(#krow)" stroke="rgba(255,255,255,.10)" stroke-width="1"/>
-<rect x="1098" y="449" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
-<circle cx="1112" cy="462" r="3.2" fill="#1FB6FF"/>
-<text x="1124" y="466" font-size="11" font-weight="500" fill="#cdd9f0">WhatsApp Business</text>
-<rect x="1098" y="483" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
-<circle cx="1112" cy="496" r="3.2" fill="#1FB6FF"/>
-<text x="1124" y="500" font-size="11" font-weight="500" fill="#cdd9f0">RCS · SMS fallback</text>
-<rect x="1098" y="517" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
-<circle cx="1112" cy="530" r="3.2" fill="#1FB6FF"/>
-<text x="1124" y="534" font-size="11" font-weight="500" fill="#cdd9f0">Transbordo humano</text>
-<line x1="1205.0" y1="264" x2="1205.0" y2="304" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
-<line x1="1205.0" y1="396" x2="1205.0" y2="436" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
-<rect x="1346" y="132" width="246" height="132" rx="14" fill="url(#krow)" stroke="#A12FCB" stroke-opacity="0.5" stroke-width="1.3"/>
-<rect x="1346" y="144" width="3.5" height="108" rx="2" fill="#A12FCB"/>
-<rect x="1364" y="152" width="196" height="58" rx="11" fill="#13202A" stroke="rgba(255,255,255,.06)"/>
-<circle cx="1380" cy="168" r="9" fill="#A12FCB"/>
-<text x="1379" y="172" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">V</text>
-<text x="1396" y="167" font-size="10" font-weight="700" fill="#cfe9ff">Vivo Empresas</text>
-<text x="1376" y="190" font-size="11.5" font-weight="600" fill="#eaf4ff">Proposta final</text>
-<text x="1376" y="204" font-size="9.5" font-weight="300" fill="#9fb8cc">Antes do cancelamento por IP</text>
-<text x="1364" y="248" font-size="10.5" font-weight="300" fill="#9AA6C4">Mensagem ativa · template HSM</text>
-<rect x="1346" y="304" width="246" height="92" rx="13" fill="#0E1426" stroke="#1FB6FF" stroke-opacity="0.4" stroke-width="1.2"/>
-<circle cx="1380" cy="350.0" r="17" fill="#0096FA" opacity="0.16"/>
-<circle cx="1380" cy="350.0" r="9" fill="#0096FA"/>
-<text x="1404" y="338" font-size="9" font-weight="700" letter-spacing="1.2" fill="#1FB6FF">BLIP STUDIO</text>
-<text x="1404" y="356" font-size="13.5" font-weight="700" fill="#fff">Agente de Retenção</text>
-<text x="1404" y="372" font-size="9.5" font-weight="300" fill="#6C7795">orquestrado · A2A · MCP</text>
-<rect x="1346" y="436" width="246" height="176" rx="13" fill="url(#krow)" stroke="rgba(255,255,255,.10)" stroke-width="1"/>
-<rect x="1362" y="449" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
-<circle cx="1376" cy="462" r="3.2" fill="#1FB6FF"/>
-<text x="1388" y="466" font-size="11" font-weight="500" fill="#cdd9f0">WhatsApp Business</text>
-<rect x="1362" y="483" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
-<circle cx="1376" cy="496" r="3.2" fill="#1FB6FF"/>
-<text x="1388" y="500" font-size="11" font-weight="500" fill="#cdd9f0">Oferta anti-churn</text>
-<rect x="1362" y="517" width="214" height="26" rx="8" fill="rgba(0,150,250,.07)" stroke="rgba(0,150,250,.28)"/>
-<circle cx="1376" cy="530" r="3.2" fill="#1FB6FF"/>
-<text x="1388" y="534" font-size="11" font-weight="500" fill="#cdd9f0">CRM · Scoring</text>
-<line x1="1469.0" y1="264" x2="1469.0" y2="304" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
-<line x1="1469.0" y1="396" x2="1469.0" y2="436" stroke="#1FB6FF" stroke-width="1.3" stroke-opacity="0.4" marker-end="url(#kar)"/>
-<rect x="26" y="636" width="1566" height="40" rx="11" fill="none" stroke="#0096FA" stroke-opacity="0.35" stroke-dasharray="5 5"/>
-<text x="809.0" y="661" text-anchor="middle" font-size="12" font-weight="600" fill="#9AA6C4"><tspan fill="#1FB6FF" font-weight="700">CAMADA COMPARTILHADA · </tspan>Agent Orchestrator · Memória LP · Copilot · Guardrails LGPD — ativa em toda a jornada</text>
+<rect x="26" y="636" width="1038" height="40" rx="11" fill="none" stroke="#0096FA" stroke-opacity="0.35" stroke-dasharray="5 5"/>
+<text x="545.0" y="661" text-anchor="middle" font-size="12" font-weight="600" fill="#9AA6C4"><tspan fill="#1FB6FF" font-weight="700">CAMADA COMPARTILHADA · </tspan>Agent Orchestrator · Memória LP · Copilot · Guardrails LGPD — ativa em toda a jornada</text>
 </svg></div>
-    <p class="sec-foot-note">Os agentes conversam entre si (A2A), consultam as fontes de dado via MCP e mantêm o contexto do cliente pela Memória LP. Identificação pelo telefone na saudação — <strong style="color:#fff;font-style:normal">sem pedir CNPJ logo de cara</strong>, eliminando o atrito que hoje gera abandono. A coorte D+15 concentra o maior volume (60% dos inadimplentes) e é o coração da operação.</p>
+    <p class="sec-foot-note">Foco do MVP em <strong style="color:#fff;font-style:normal">D-3 e D0</strong> (preventivo) para frear a entrada no over 15, sem sobrepor as equipes de cobrança que já atuam após o D+15. Os agentes consultam as fontes de dado via MCP e mantêm o contexto do cliente pela Memória LP. Identificação pelo telefone na saudação — <strong style="color:#fff;font-style:normal">sem pedir CNPJ logo de cara</strong> — e pagamento resolvido dentro do WhatsApp, <strong style="color:#fff;font-style:normal">sem jogar o cliente num portal com login e senha</strong>. Renegociação complexa fica fora do escopo inicial.</p>
 
     <!-- MOCK -->
     <div class="reveal" style="margin-top:100px">
@@ -755,17 +704,17 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
       <div class="wa-demo">
         <div>
           <h3 style="font-size:26px;margin:18px 0 12px;max-width:20ch">A experiência: humana, fluida e resolutiva.</h3>
-          <p class="lead" style="font-size:16px">Sem CNPJ na saudação. Sem fluxo robótico. O cliente é reconhecido, entende a situação e paga — tudo dentro da conversa, em segundos. Exatamente a humanização consultiva que o B2B espera, automatizada e em escala.</p>
+          <p class="lead" style="font-size:16px">Sem CNPJ na saudação. Sem portal, sem login e senha. O cliente é reconhecido, recebe o lembrete antes do vencimento e paga — por PIX ou boleto — tudo dentro da conversa, em segundos. Pagar em dia é o que evita a entrada no over 15.</p>
         </div>
         <div class="phone">
           <div class="wa-top"><div class="wa-av">V</div><div class="wa-name">Vivo Empresas <small>conta oficial · online</small></div></div>
           <div class="wa-body">
-            <div class="bub in">Olá, João! 👋 Aqui é a Vivo Empresas.<br><br>Sua fatura de <b>R$ 50,00</b> da linha (11) 9xxxx venceu há 15 dias. Quer regularizar agora, rapidinho?<div class="time">09:12</div></div>
-            <div class="bub out">Quero sim, mas tá apertado esse mês<div class="time">09:13</div></div>
-            <div class="bub in">Sem problema, a gente resolve junto 💙<br>Posso te oferecer:<div class="btnrow"><div class="wabtn pix">⚡ Pagar à vista no PIX</div><div class="wabtn">📅 Dividir em 2x no PIX</div><div class="wabtn">💜 Débito automático + bônus de internet</div></div><div class="time">09:13</div></div>
-            <div class="bub out">PIX à vista 👍<div class="time">09:14</div></div>
-            <div class="bub in">Perfeito! Aqui está o seu <b>PIX Copia e Cola</b> 👇<br><br><span style="font-family:monospace;font-size:11px;color:#9fdcff;word-break:break-all">00020126580014br.gov.bcb.pix...VIVO5050</span><div class="time">09:14</div></div>
-            <div class="bub in">✅ <b>Pagamento confirmado!</b> Sua linha já está 100% ativa. Obrigado, João! 🎉<div class="time">09:15</div></div>
+            <div class="bub in">Olá, João! 👋 Aqui é a Vivo Empresas.<br><br>Passando pra lembrar: sua fatura de <b>R$ 50,00</b> da linha (11) 9xxxx <b>vence em 3 dias</b>. Quer já deixar paga?<div class="time">09:12</div></div>
+            <div class="bub out">Pode ser 👍<div class="time">09:13</div></div>
+            <div class="bub in">Show! Como prefere pagar?<div class="btnrow"><div class="wabtn pix">⚡ PIX Copia e Cola</div><div class="wabtn">📄 Boleto (2ª via)</div></div><div class="time">09:13</div></div>
+            <div class="bub out">PIX 👍<div class="time">09:14</div></div>
+            <div class="bub in">Aqui está o seu <b>PIX Copia e Cola</b> 👇<br><br><span style="font-family:monospace;font-size:11px;color:#9fdcff;word-break:break-all">00020126580014br.gov.bcb.pix...VIVO5050</span><div class="time">09:14</div></div>
+            <div class="bub in">✅ <b>Pagamento confirmado!</b> Tudo certo com a sua linha. Obrigado por pagar em dia, João! 🎉<div class="time">09:15</div></div>
           </div>
         </div>
       </div>
@@ -778,8 +727,8 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow dark">06 — O que precisamos da Vivo</div>
-      <h2 class="section-title">Tudo que viabiliza o <b>go-live</b> da PoC.</h2>
-      <p class="lead">Para tirar a arquitetura do papel, estes são os acessos, integrações e definições que precisamos do lado da Vivo. Quanto antes destravados, mais rápido entramos em produção na coorte D+15.</p>
+      <h2 class="section-title">Tudo que viabiliza o <b>MVP</b>.</h2>
+      <p class="lead">Para tirar o MVP do papel, estes são os acessos, integrações e definições que precisamos do lado da Vivo. O maior desafio é a burocracia interna — então o foco é destravar o caminho mais simples e rápido para agir em D-3 e D0.</p>
     </div>
     <div class="req-grid reveal" style="color:#fff">
       <div class="req">
@@ -792,53 +741,53 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
         </ul>
       </div>
       <div class="req v">
-        <div class="rn"><div class="ic">📊</div><div><div class="rk">Bloco 02 · Dados</div><h4>Base de Inadimplentes</h4></div></div>
+        <div class="rn"><div class="ic">📊</div><div><div class="rk">Bloco 02 · Dados</div><h4>Base de Vencimentos</h4></div></div>
         <ul>
-          <li><span class="ck">✓</span><span><b>Feed da base segmentada por prazo de atraso</b> (D+15 primeiro), com frequência de atualização definida (ex.: batch diário).</span></li>
-          <li><span class="ck">✓</span><span>Campos mínimos: <b>identificador do cliente, telefone, valor da fatura, vencimento, dias de atraso e status</b>.</span></li>
+          <li><span class="ck">✓</span><span><b>Feed de faturas a vencer e recém-vencidas</b> (foco D-3 e D0), seguindo os ciclos de faturamento, com atualização definida (ex.: batch diário).</span></li>
+          <li><span class="ck">✓</span><span>Campos mínimos: <b>identificador do cliente, telefone, valor da fatura, data de vencimento e status de pagamento</b>.</span></li>
+          <li><span class="ck">✓</span><span><b>Forma de acesso viável</b> sem consultas massivas pesadas — definir o recorte de dados que a Vivo consegue liberar com agilidade.</span></li>
           <li><span class="ck">✓</span><span><b>Opt-in / opt-out</b> e base legal de contato — registro auditável (LGPD).</span></li>
-          <li><span class="ck">✓</span><span><b>Baseline de KPIs atuais</b>: taxa de recuperação, custo por contato e mix de canais hoje.</span></li>
         </ul>
       </div>
       <div class="req">
         <div class="rn"><div class="ic">🔌</div><div><div class="rk">Bloco 03 · Integrações</div><h4>APIs &amp; Endpoints</h4></div></div>
         <ul>
-          <li><span class="ck">✓</span><span><b>API de consulta de fatura / status</b> — para confirmar pagamento e retirar o cliente da régua em tempo real.</span></li>
-          <li><span class="ck">✓</span><span><b>Geração de PIX dinâmico</b> (Copia e Cola) e cadastro de <b>PIX Automático / débito automático</b>.</span></li>
+          <li><span class="ck">✓</span><span><b>API de consulta de fatura / status</b> — para confirmar pagamento e encerrar o fluxo em tempo real.</span></li>
+          <li><span class="ck">✓</span><span><b>Geração de PIX dinâmico</b> (Copia e Cola) <b>e endpoint do boleto</b> (2ª via / boleto dinâmico) dentro da conversa.</span></li>
           <li><span class="ck">✓</span><span><b>Webhook de conciliação de pagamento</b> — confirmação imediata para encerrar o fluxo.</span></li>
-          <li><span class="ck">✓</span><span><b>API de renegociação / parcelamento</b> (condições e geração de acordo) e leitura/escrita no <b>CRM</b>.</span></li>
+          <li><span class="ck">✓</span><span><b>Acesso à fatura sem portal/login</b>: o dado precisa chegar ao cliente no WhatsApp, sem barreira de autenticação.</span></li>
         </ul>
       </div>
       <div class="req v">
         <div class="rn"><div class="ic">🔑</div><div><div class="rk">Bloco 04 · Acessos</div><h4>Ambientes &amp; Credenciais</h4></div></div>
         <ul>
+          <li><span class="ck">✓</span><span><b>Acordo de confidencialidade (NDA)</b> e documentação necessária encaminhados para destravar o início.</span></li>
           <li><span class="ck">✓</span><span><b>Ambiente de homologação (sandbox)</b> para integração e testes ponta a ponta antes da produção.</span></li>
-          <li><span class="ck">✓</span><span><b>Credenciais de API</b> (OAuth/tokens) com escopos definidos e ambiente de teste do PIX.</span></li>
-          <li><span class="ck">✓</span><span><b>Allowlist de IP</b> / requisitos de rede e segurança, se aplicável.</span></li>
-          <li><span class="ck">✓</span><span>Documentação técnica das APIs e contratos de dados (schemas).</span></li>
+          <li><span class="ck">✓</span><span><b>Credenciais de API</b> (OAuth/tokens) com escopos definidos e ambiente de teste de PIX e boleto.</span></li>
+          <li><span class="ck">✓</span><span>Documentação técnica das APIs e contratos de dados (schemas), evitando processos longos de compras.</span></li>
         </ul>
       </div>
       <div class="req">
         <div class="rn"><div class="ic">📐</div><div><div class="rk">Bloco 05 · Regras</div><h4>Política de Negócio</h4></div></div>
         <ul>
-          <li><span class="ck">✓</span><span><b>Política de cobrança</b>: horários permitidos, frequência máxima de contato e tom de voz da marca.</span></li>
-          <li><span class="ck">✓</span><span><b>Condições de renegociação aprovadas</b>: descontos, número de parcelas e juros possíveis.</span></li>
-          <li><span class="ck">✓</span><span><b>Regra do bônus de internet</b> por adesão ao débito automático (valor e elegibilidade).</span></li>
-          <li><span class="ck">✓</span><span><b>Critérios de transbordo</b> para humano e <b>regra de saída da régua</b> (pagou, contestou, acordo).</span></li>
+          <li><span class="ck">✓</span><span><b>Política de comunicação</b>: horários permitidos, frequência máxima de contato e tom de voz da marca.</span></li>
+          <li><span class="ck">✓</span><span><b>Classificação das mensagens</b> (Utility × Marketing) junto à Meta, para otimizar custo e entregabilidade.</span></li>
+          <li><span class="ck">✓</span><span><b>Calendário dos ciclos de faturamento</b> para disparar nos momentos certos (D-3 e D0).</span></li>
+          <li><span class="ck">✓</span><span><b>Regra de saída do fluxo</b> (pagou, contestou) e critério de transbordo para humano quando necessário.</span></li>
         </ul>
       </div>
       <div class="req v">
         <div class="rn"><div class="ic">🤝</div><div><div class="rk">Bloco 06 · Governança</div><h4>Pontos Focais</h4></div></div>
         <ul>
-          <li><span class="ck">✓</span><span><b>Ponto focal técnico</b> (TI / integração) para APIs, webhooks e ambientes.</span></li>
-          <li><span class="ck">✓</span><span><b>Ponto focal de negócio</b> (cobrança / financeiro) para regras e metas.</span></li>
-          <li><span class="ck">✓</span><span><b>Aprovador jurídico / LGPD</b> para base legal, templates e tratamento de dados.</span></li>
-          <li><span class="ck">✓</span><span>Cadência de acompanhamento conjunto durante a PoC (rituais e dashboards).</span></li>
+          <li><span class="ck">✓</span><span><b>Ponto focal técnico</b> (TI / responsáveis pelos sistemas) para APIs, webhooks e ambientes.</span></li>
+          <li><span class="ck">✓</span><span><b>Validação com os times de ES e de cobrança</b> sobre cronograma e APIs viáveis no curto prazo.</span></li>
+          <li><span class="ck">✓</span><span><b>Aprovador jurídico / LGPD</b> para NDA, base legal, templates e tratamento de dados.</span></li>
+          <li><span class="ck">✓</span><span>Cadência de acompanhamento conjunto durante o MVP (rituais e status semanal).</span></li>
         </ul>
       </div>
     </div>
     <div class="req-note reveal" style="color:var(--mut)">
-      <b>Formato sugerido para o primeiro envio:</b> base de inadimplentes D+15 em arquivo estruturado (CSV/JSON) com os campos mínimos acima, junto com a documentação das APIs de fatura, PIX e CRM em ambiente de homologação. Com isso destravado, conseguimos iniciar a integração e o desenho dos templates em paralelo.
+      <b>Formato sugerido para o primeiro envio:</b> base de faturas a vencer (D-3 / D0) em arquivo estruturado (CSV/JSON) com os campos mínimos acima, junto com a documentação das APIs de fatura, PIX e boleto em ambiente de homologação — e o NDA encaminhado. Com isso destravado, conseguimos iniciar a integração e o desenho dos templates em paralelo.
     </div>
   </div>
 </section>
@@ -848,31 +797,31 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow">07 — Simulação de Impacto</div>
-      <h2 class="section-title">Quanto a Vivo <b>antecipa de caixa</b> por mês.</h2>
-      <p class="lead">Ajuste as premissas e veja o potencial de recuperação sobre a coorte de inadimplentes D+15. Os cenários usam benchmarks reais de conversão da cobrança conversacional Blip.</p>
+      <h2 class="section-title">O resultado rápido que <b>abre portas.</b></h2>
+      <p class="lead">A meta primária do MVP é estratégica: provar redução do over 15 e destravar suporte interno. O retorno financeiro é a prova concreta. Ajuste as premissas — a base (60% de conversão, ticket R$ 50) foi a apresentada à Vivo.</p>
     </div>
     <div class="sim reveal">
       <div class="sim-grid">
         <div>
           <h3>Premissas da operação</h3>
-          <div class="sub">Base: altas mensais e perfil de inadimplência informados pela Vivo.</div>
+          <div class="sub">Base: altas mensais e perfil de entrada no over 15 informados pela Vivo.</div>
           <div class="ctrl"><label>Altas por mês <span id="v-altas">7.000</span></label><input type="range" id="altas" min="3000" max="12000" step="500" value="7000"></div>
-          <div class="ctrl"><label>% inadimplentes em D+15 <span id="v-inad">60%</span></label><input type="range" id="inad" min="30" max="75" step="1" value="60"></div>
+          <div class="ctrl"><label>% que entram no over 15 <span id="v-inad">60%</span></label><input type="range" id="inad" min="30" max="75" step="1" value="60"></div>
           <div class="ctrl"><label>Ticket médio (R$) <span id="v-ticket">R$ 50</span></label><input type="range" id="ticket" min="30" max="150" step="5" value="50"></div>
           <div style="margin-top:34px">
-            <label style="font-size:14px;font-weight:500;display:block;margin-bottom:12px">Cenário de conversão da régua ativa</label>
+            <label style="font-size:14px;font-weight:500;display:block;margin-bottom:12px">Cenário de conversão do preventivo</label>
             <div class="scenario-tabs">
               <div class="stab" data-conv="35">Conservador<br><small style="font-weight:400;color:inherit">35%</small></div>
-              <div class="stab on" data-conv="50">Base<br><small style="font-weight:400;color:inherit">50%</small></div>
+              <div class="stab on" data-conv="60">Base · Vivo<br><small style="font-weight:400;color:inherit">60%</small></div>
               <div class="stab" data-conv="65">Benchmark Aurora<br><small style="font-weight:400">65%</small></div>
             </div>
           </div>
         </div>
         <div class="sim-out">
-          <div class="out-hero"><div class="lbl">Caixa antecipado por mês</div><div class="big" id="o-caixa">R$ 105.000</div><div class="sm" id="o-caixa-ano">≈ R$ 1,26 mi recuperados ao longo de 12 meses</div></div>
-          <div class="out-row"><div class="ob"><div class="v" id="o-clientes">2.100</div><div class="l">Clientes recuperados / mês na coorte D+15</div></div><div class="ob"><div class="v g" id="o-inad30">↓ 40%</div><div class="l">Redução estimada no estoque de inadimplência aos 30 dias</div></div></div>
-          <div class="out-row"><div class="ob"><div class="v" id="o-base">4.200</div><div class="l">Inadimplentes na coorte foco (D+15)</div></div><div class="ob"><div class="v" id="o-aberto">R$ 210k</div><div class="l">Valor total em aberto na coorte / mês</div></div></div>
-          <p class="sim-note">Simulação ilustrativa para fins de proposta. Conversão sobre a coorte D+15; cenário "Benchmark Aurora" usa os 65% de conversão de mensagens ativas observados no case Aurora Coop. A redução de inadimplência em D+30 considera o efeito de antecipar a regularização antes do rollover natural para 30 dias. Não considera ganho adicional de LTV pela retenção de linhas que seriam canceladas por IP (19% em 7 meses).</p>
+          <div class="out-hero"><div class="lbl">Caixa recuperado por mês</div><div class="big" id="o-caixa">R$ 105.000</div><div class="sm" id="o-caixa-ano">≈ R$ 1,26 mi ao longo de 12 meses</div></div>
+          <div class="out-row"><div class="ob"><div class="v" id="o-clientes">2.100</div><div class="l">Clientes que pagam em dia / mês (não entram no over 15)</div></div><div class="ob"><div class="v g" id="o-inad30">↓ 30%</div><div class="l">Redução estimada na entrada do over 15</div></div></div>
+          <div class="out-row"><div class="ob"><div class="v" id="o-base">4.200</div><div class="l">Clientes que hoje entram no over 15 / mês</div></div><div class="ob"><div class="v" id="o-aberto">R$ 210k</div><div class="l">Valor em risco nesse grupo / mês</div></div></div>
+          <p class="sim-note">Simulação ilustrativa para fins de proposta. O cenário "Base · Vivo" usa os 60% de conversão e ticket de R$ 50 apresentados na reunião (≈ R$ 105.000/mês); "Benchmark Aurora" usa os 65% de conversão de mensagens ativas do case Aurora Coop. O objetivo central do MVP é demonstrar a redução do over 15 — o indicador oficial da companhia — para sustentar a expansão futura.</p>
         </div>
       </div>
     </div>
@@ -883,16 +832,16 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <section class="section dark-sec" style="padding-top:0">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow">08 — Roadmap de Desenvolvimento</div>
-      <h2 class="section-title">Do diagnóstico ao <b>go-live completo.</b></h2>
-      <p class="lead">A régua entra no ar inteira, de uma só vez — do preventivo (D-3) à retenção (D+60). Sem ondas, sem coortes faseadas: todos os estágios da jornada ativos desde o primeiro dia de produção.</p>
+      <div class="eyebrow">08 — Roadmap do MVP</div>
+      <h2 class="section-title">Do destrave técnico ao <b>MVP no ar.</b></h2>
+      <p class="lead">Escopo enxuto e propositalmente simples: agir em D-3 e D0 para frear a entrada no over 15. Sem renegociação complexa no início. A expectativa é ter o MVP operacional ainda em julho, conforme a celeridade na liberação das APIs e dos dados.</p>
     </div>
     <div class="road reveal">
-      <div class="rd"><div class="dot">01</div><div class="c"><div class="ph">Fase 1 · Diagnóstico</div><h4>Mapeamento consultivo do fluxo atual</h4><p>Auditoria do bot atual, identificação de gargalos como o pedido de CNPJ na saudação, e desenho dos pontos de atrito. Definição de KPIs e baseline de toda a base.</p></div></div>
-      <div class="rd"><div class="dot">02</div><div class="c"><div class="ph">Fase 2 · Desenho da PoC</div><h4>Arquitetura multiagente no Blip Studio</h4><p>Modelagem de todos os agentes da jornada (Preventivo, Cobrança, Negociação, Pagamento e Retenção) e do transbordo humano. Definição da régua completa, templates HSM e integração do PIX.</p></div></div>
-      <div class="rd"><div class="dot">03</div><div class="c"><div class="ph">Fase 3 · Integração &amp; Homologação</div><h4>Conexão de sistemas e testes ponta a ponta</h4><p>Integração das APIs (fatura, PIX, renegociação, CRM) e dos webhooks de conciliação em sandbox. Validação de todos os estágios de D, dos templates e das regras de negócio antes da produção.</p></div></div>
-      <div class="rd"><div class="dot">04</div><div class="c"><div class="ph">Fase 4 · Go-Live Completo</div><h4>Régua inteira no ar, de uma só vez</h4><p>Ativação simultânea de toda a jornada — D-3, D0, D+5, D+15, D+30 e D+60 — para a base de inadimplentes. Medição de conversão, caixa recuperado e redução da inadimplência desde o primeiro dia.</p></div></div>
-      <div class="rd"><div class="dot">05</div><div class="c"><div class="ph">Fase 5 · Otimização Contínua</div><h4>Tuning dos agentes e da régua</h4><p>Ajuste de tom, timing e ofertas com base nos dados reais. Refinamento das condições de renegociação e dos incentivos de débito automático para maximizar conversão ao longo do tempo.</p></div></div>
+      <div class="rd"><div class="dot">01</div><div class="c"><div class="ph">Fase 1 · Destrave</div><h4>NDA e viabilidade de APIs</h4><p>Assinatura do acordo de confidencialidade e contato com os responsáveis pelos sistemas da Vivo para verificar disponibilidade e acesso às APIs e aos dados necessários — o principal gargalo a resolver.</p></div></div>
+      <div class="rd"><div class="dot">02</div><div class="c"><div class="ph">Fase 2 · Mapeamento técnico</div><h4>Pontos de integração com os times Vivo</h4><p>Reuniões com as equipes técnicas para explicar o projeto e mapear endpoints de fatura, PIX e boleto, o webhook de conciliação e a forma de acesso aos dados — evitando consultas massivas e desenvolvimentos pesados no curto prazo.</p></div></div>
+      <div class="rd"><div class="dot">03</div><div class="c"><div class="ph">Fase 3 · Desenho do MVP</div><h4>Fluxo preventivo no Blip Studio</h4><p>Modelagem dos agentes Preventivo e de Cobrança, templates HSM classificados como Utility junto à Meta, e a entrega de PIX e boleto dentro da conversa — sem portal, login ou senha.</p></div></div>
+      <div class="rd"><div class="dot">04</div><div class="c"><div class="ph">Fase 4 · Go-Live do MVP</div><h4>D-3 e D0 no ar nos ciclos de faturamento</h4><p>Ativação dos disparos preventivos sobre os vencimentos, medindo a redução da entrada no over 15 e o caixa recuperado. Resultado rápido para sustentar o suporte interno e a apresentação aos stakeholders.</p></div></div>
+      <div class="rd"><div class="dot">05</div><div class="c"><div class="ph">Fase 5 · Evolução</div><h4>Ampliar após provar o over 15</h4><p>Com o indicador validado, evoluir para novos meios de pagamento, jornadas adicionais e ofertas — destravando as próximas fases com base política e de dados consolidada.</p></div></div>
     </div>
   </div>
 </section>
@@ -903,12 +852,12 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
     <div class="reveal in">
       <div class="eyebrow purple" style="justify-content:center">Próximo passo</div>
       <h2 style="margin-top:24px">Vamos <span class="grad">acelerar</span><br>essa conversa?</h2>
-      <p>Estamos prontos para apresentar o diagnóstico estruturado e desenhar a PoC de cobrança Blip × Vivo. Do MVP ao rollout — uma régua que antecipa caixa e mantém o cliente.</p>
+      <p>Estamos prontos para destravar o NDA, mapear as APIs com os times técnicos e colocar o MVP no ar — o primeiro passo para reduzir o over 15 da Vivo Empresas.</p>
       <div class="cta-card">
         <div class="who">Executiva de contas</div>
         <div class="nm">Cristiane Rosa</div>
-        <div class="rl">Vamos avançar com a PoC de cobrança</div>
-        <a class="wa-cta" href="https://wa.me/5511973638069?text=Ol%C3%A1%20Cristiane!%20Quero%20avan%C3%A7ar%20com%20a%20PoC%20de%20cobran%C3%A7a%20Blip%20%C3%97%20Vivo." target="_blank">
+        <div class="rl">Vamos avançar com o MVP de cobrança</div>
+        <a class="wa-cta" href="https://wa.me/5511973638069?text=Ol%C3%A1%20Cristiane!%20Quero%20avan%C3%A7ar%20com%20o%20MVP%20de%20cobran%C3%A7a%20Blip%20%C3%97%20Vivo." target="_blank">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.737-.979zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.078 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/></svg>
           Falar com a Cristiane no WhatsApp
         </a>
@@ -920,7 +869,7 @@ footer .fl{display:flex;align-items:center;justify-content:center;gap:14px;margi
 <footer>
   <div class="wrap">
     <div class="fl"><span class="brand"><span class="dot"></span> blip</span> <span style="color:var(--mut-2);font-weight:300">×</span> <span style="color:var(--vivo-soft)">Vivo Empresas</span></div>
-    <p>Proposta de PoC — Régua de Cobrança Conversacional · B2B Reneg &amp; PIX</p>
+    <p>Proposta de MVP — Cobrança Preventiva Conversacional · Foco no over 15</p>
     <p style="margin-top:6px;font-size:11.5px">Documento consultivo Blip. Estatísticas de mercado com fontes citadas ao longo do material. Simulações ilustrativas para fins de proposta.</p>
   </div>
 </footer>
@@ -930,7 +879,7 @@ const nav=document.getElementById('nav');
 addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>40)});
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-let conv=0.50;
+let conv=0.60;
 const fmt=n=>n.toLocaleString('pt-BR');
 const brl=n=>'R$ '+Math.round(n).toLocaleString('pt-BR');
 const brlK=n=>{if(n>=1e6)return 'R$ '+(n/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})+' mi';if(n>=1e3)return 'R$ '+Math.round(n/1e3)+'k';return 'R$ '+Math.round(n);};
@@ -938,13 +887,12 @@ const elAltas=document.getElementById('altas'),elInad=document.getElementById('i
 function calc(){
   const altas=+elAltas.value,inad=+elInad.value/100,ticket=+elTicket.value;
   const base=Math.round(altas*inad),aberto=base*ticket,clientes=Math.round(base*conv),caixa=clientes*ticket;
-  const stock30=Math.round(altas*0.50),newStock30=Math.max(0,base-clientes);
-  const red=Math.max(0,Math.round((1-(newStock30/stock30))*100));
+  const red=Math.round(conv*100);
   document.getElementById('v-altas').textContent=fmt(altas);
   document.getElementById('v-inad').textContent=(inad*100).toFixed(0)+'%';
   document.getElementById('v-ticket').textContent='R$ '+ticket;
   document.getElementById('o-caixa').textContent=brl(caixa);
-  document.getElementById('o-caixa-ano').textContent='≈ '+brlK(caixa*12)+' recuperados ao longo de 12 meses';
+  document.getElementById('o-caixa-ano').textContent='≈ '+brlK(caixa*12)+' ao longo de 12 meses';
   document.getElementById('o-clientes').textContent=fmt(clientes);
   document.getElementById('o-inad30').textContent='↓ '+red+'%';
   document.getElementById('o-base').textContent=fmt(base);
